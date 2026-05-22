@@ -8,17 +8,9 @@
 import SwiftUI
 
 struct ContentView: View {
+    @StateObject private var viewModel = TaskListViewModel()
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        TaskListView(viewModel: viewModel)
     }
-}
-
-#Preview {
-    ContentView()
 }

@@ -6,15 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B400023E2FBFE44100B3C346 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = B400023D2FBFE43D00B3C346 /* README.md */; };
+		B40002402FBFE83700B3C346 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = B400023F2FBFE82F00B3C346 /* .gitignore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		B4C50ACC2FBD8A72002ADE5C /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = B4C50AB52FBD8A70002ADE5C /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = B4C50ABC2FBD8A70002ADE5C;
-			remoteInfo = TaskExplorer;
-		};
-		B4C50AD62FBD8A72002ADE5C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = B4C50AB52FBD8A70002ADE5C /* Project object */;
 			proxyType = 1;
@@ -24,9 +22,10 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		B400023D2FBFE43D00B3C346 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		B400023F2FBFE82F00B3C346 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		B4C50ABD2FBD8A70002ADE5C /* TaskExplorer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TaskExplorer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B4C50ACB2FBD8A72002ADE5C /* TaskExplorerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TaskExplorerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		B4C50AD52FBD8A72002ADE5C /* TaskExplorerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TaskExplorerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -38,11 +37,6 @@
 		B4C50ACE2FBD8A72002ADE5C /* TaskExplorerTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = TaskExplorerTests;
-			sourceTree = "<group>";
-		};
-		B4C50AD82FBD8A72002ADE5C /* TaskExplorerUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = TaskExplorerUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -62,22 +56,16 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		B4C50AD22FBD8A72002ADE5C /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		B4C50AB42FBD8A70002ADE5C = {
 			isa = PBXGroup;
 			children = (
+				B400023F2FBFE82F00B3C346 /* .gitignore */,
+				B400023D2FBFE43D00B3C346 /* README.md */,
 				B4C50ABF2FBD8A70002ADE5C /* TaskExplorer */,
 				B4C50ACE2FBD8A72002ADE5C /* TaskExplorerTests */,
-				B4C50AD82FBD8A72002ADE5C /* TaskExplorerUITests */,
 				B4C50ABE2FBD8A70002ADE5C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -87,7 +75,6 @@
 			children = (
 				B4C50ABD2FBD8A70002ADE5C /* TaskExplorer.app */,
 				B4C50ACB2FBD8A72002ADE5C /* TaskExplorerTests.xctest */,
-				B4C50AD52FBD8A72002ADE5C /* TaskExplorerUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -140,29 +127,6 @@
 			productReference = B4C50ACB2FBD8A72002ADE5C /* TaskExplorerTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		B4C50AD42FBD8A72002ADE5C /* TaskExplorerUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = B4C50AE52FBD8A72002ADE5C /* Build configuration list for PBXNativeTarget "TaskExplorerUITests" */;
-			buildPhases = (
-				B4C50AD12FBD8A72002ADE5C /* Sources */,
-				B4C50AD22FBD8A72002ADE5C /* Frameworks */,
-				B4C50AD32FBD8A72002ADE5C /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				B4C50AD72FBD8A72002ADE5C /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				B4C50AD82FBD8A72002ADE5C /* TaskExplorerUITests */,
-			);
-			name = TaskExplorerUITests;
-			packageProductDependencies = (
-			);
-			productName = TaskExplorerUITests;
-			productReference = B4C50AD52FBD8A72002ADE5C /* TaskExplorerUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
-		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -177,10 +141,6 @@
 						CreatedOnToolsVersion = 16.4;
 					};
 					B4C50ACA2FBD8A72002ADE5C = {
-						CreatedOnToolsVersion = 16.4;
-						TestTargetID = B4C50ABC2FBD8A70002ADE5C;
-					};
-					B4C50AD42FBD8A72002ADE5C = {
 						CreatedOnToolsVersion = 16.4;
 						TestTargetID = B4C50ABC2FBD8A70002ADE5C;
 					};
@@ -202,7 +162,6 @@
 			targets = (
 				B4C50ABC2FBD8A70002ADE5C /* TaskExplorer */,
 				B4C50ACA2FBD8A72002ADE5C /* TaskExplorerTests */,
-				B4C50AD42FBD8A72002ADE5C /* TaskExplorerUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -212,17 +171,12 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B400023E2FBFE44100B3C346 /* README.md in Resources */,
+				B40002402FBFE83700B3C346 /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		B4C50AC92FBD8A72002ADE5C /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		B4C50AD32FBD8A72002ADE5C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -246,13 +200,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		B4C50AD12FBD8A72002ADE5C /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -260,11 +207,6 @@
 			isa = PBXTargetDependency;
 			target = B4C50ABC2FBD8A70002ADE5C /* TaskExplorer */;
 			targetProxy = B4C50ACC2FBD8A72002ADE5C /* PBXContainerItemProxy */;
-		};
-		B4C50AD72FBD8A72002ADE5C /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = B4C50ABC2FBD8A70002ADE5C /* TaskExplorer */;
-			targetProxy = B4C50AD62FBD8A72002ADE5C /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -509,50 +451,6 @@
 			};
 			name = Release;
 		};
-		B4C50AE62FBD8A72002ADE5C /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = DMH4UQA9W4;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
-				MACOSX_DEPLOYMENT_TARGET = 15.5;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.mnkadafi.TaskExplorerUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_TARGET_NAME = TaskExplorer;
-				XROS_DEPLOYMENT_TARGET = 2.5;
-			};
-			name = Debug;
-		};
-		B4C50AE72FBD8A72002ADE5C /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = DMH4UQA9W4;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
-				MACOSX_DEPLOYMENT_TARGET = 15.5;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.mnkadafi.TaskExplorerUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_TARGET_NAME = TaskExplorer;
-				XROS_DEPLOYMENT_TARGET = 2.5;
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -579,15 +477,6 @@
 			buildConfigurations = (
 				B4C50AE32FBD8A72002ADE5C /* Debug */,
 				B4C50AE42FBD8A72002ADE5C /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		B4C50AE52FBD8A72002ADE5C /* Build configuration list for PBXNativeTarget "TaskExplorerUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				B4C50AE62FBD8A72002ADE5C /* Debug */,
-				B4C50AE72FBD8A72002ADE5C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
