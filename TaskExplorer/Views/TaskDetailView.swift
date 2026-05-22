@@ -54,6 +54,7 @@ struct TaskDetailView: View {
             }
             .padding()
         }
+        .background(Color(.systemGroupedBackground))
         .toolbar(.hidden, for: .navigationBar)
     }
 }
